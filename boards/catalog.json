@@ -1,0 +1,12 @@
+{
+    "esp32": {
+        "freenove-esp32-s3-wroom-lite-n16r16": {
+            "docs": "https://docs.freenove.com/projects/fnk0099/en/latest/",
+            "photo": "https://raw.githubusercontent.com/php-baremetal/boards-freenove/main/assets/freenove-esp32-s3-wroom-lite-n16r16.png"
+        },
+        "freenove-esp32-s3-wroom-lite-n16r8": {
+            "docs": "https://docs.freenove.com/projects/fnk0099/en/latest/",
+            "photo": "https://raw.githubusercontent.com/php-baremetal/boards-freenove/main/assets/freenove-esp32-s3-wroom-lite-n16r8.png"
+        }
+    }
+}
